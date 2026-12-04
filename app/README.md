@@ -1,17 +1,8 @@
-# ticket_app
+# app — Flutter 앱
 
-A new Flutter project.
+실행·빌드·구조·설계 이유는 [루트 README](../README.md)를 보세요. Flutter 3.47 이상이 필요합니다.
 
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+```bash
+flutter pub get
+flutter build apk --release
+```
