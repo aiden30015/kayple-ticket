@@ -2,7 +2,6 @@
 
 공연/전시 티켓 예약 서비스. **같은 기능을 Flutter 앱(`app/`)과 React 웹(`web/`)으로** 만든다. 백엔드는 주어진 API만 쓴다.
 - 제한 시간 1시간. 다 못 해도 한 데까지 제출 (무엇부터 했는지도 평가)
-- 원문: https://recruit.kayple.com/lje-dhvepqzhai/
 
 ## 1. 구현 범위
 
